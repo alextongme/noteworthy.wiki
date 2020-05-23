@@ -1,6 +1,6 @@
 ### `users`
 ***
-| `column` | `data type` | restrictions |
+| `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | email | string | not null, unique |
@@ -12,7 +12,7 @@
 
 ### notebooks
 ***
-| column | data type | restrictions |
+| `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | name | string | not null |
@@ -22,7 +22,7 @@
 
 ### notes
 ***
-| column | data type | restrictions |
+| `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | text | string |  |
@@ -32,7 +32,7 @@
 
 ### tags
 ***
-| column | data type | restrictions |
+| `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | tag_name | string |  |
@@ -41,9 +41,9 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### shortcuts
+### `shortcuts`
 ***
-| column | data type | restrictions |
+| `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | notebook_id | integer | foreign_key |
