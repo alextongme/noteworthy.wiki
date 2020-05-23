@@ -13,6 +13,7 @@ the following is a breakdown of the minimum viable product (mvp) for this web ap
 
 ### notes
 * create, read, update & destroy notes
+* trash bin for notes that purge in 30 days after removal
 * assign all notes to a notebook
 * sorting functionality for views (date created, date modified, title)
 * filter notes by tags
@@ -37,6 +38,10 @@ the following is a breakdown of the minimum viable product (mvp) for this web ap
 * allow users to share notes with each other
 * allow real-time collaboration between users on shared documents
 
+### spaces for businesses/teams
+* teams can share notebooks, notes, files in a dedicated "space"
+* news area for team articles and updates
+* notes can be pinned for entire teams
 ### chat functionality
 * allow users to be friends and chat with each other about notes
 
