@@ -3,10 +3,10 @@
 | column | data type | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| email | string | restrictions |
-| username | string | restrictions |
-| password_digest | string | restrictions |
-| session_token | string | restrictions |
+| email | string | not null, unique |
+| username | string | not null, unique |
+| password_digest | string | not null |
+| session_token | string | not null, unique |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -15,8 +15,8 @@
 | column | data type | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| name | string | restrictions |
-| author_id | integer | foreign key |
+| name | string | not null |
+| author_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -25,7 +25,7 @@
 | column | data type | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| text | string | restrictions |
+| text | string |  |
 | notebook_id | integer | foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
@@ -35,7 +35,7 @@
 | column | data type | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| tag_name | string | restrictions |
+| tag_name | string |  |
 | notebook_id | integer | foreign_key |
 | note_id | integer | foreign key |
 | created_at | date | not null |
