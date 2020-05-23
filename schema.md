@@ -16,10 +16,17 @@
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | name | string | not null |
-| author_id | integer | not null, foreign key |
-| shortcut | boolean | not null, false default |
 | created_at | date | not null |
 | updated_at | date | not null |
+
+### `user_notebooks`
+***
+| `column` | `data type` | `restrictions` |
+|--------|-----------|--------------|
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| notebook_id | integer | not null, foreign key |
+| shortcut | boolean | not null, false default |
 
 ### `notes`
 ***
@@ -29,11 +36,19 @@
 | title | string | not null, unique |
 | body | string |  |
 | notebook_id | integer | foreign key |
-| shortcut | boolean | not null, false default |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `users_tags`
+### `user_notes`
+***
+| `column` | `data type` | `restrictions` |
+|--------|-----------|--------------|
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| note_id | integer | not null, foreign key |
+| shortcut | boolean | not null, false default |
+
+### `user_tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -52,7 +67,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `tagged_notes`
+### `note_tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -62,7 +77,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `tagged_notebooks`
+### `notebook_tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
