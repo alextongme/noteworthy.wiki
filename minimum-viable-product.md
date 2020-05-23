@@ -1,4 +1,4 @@
-##### here is a breakdown of the minimum viable product (mvp) for this web application
+the following is a breakdown of the minimum viable product (mvp) for this web application:
 
 ### heroku hosting
 * host up initial master branch on heroku
