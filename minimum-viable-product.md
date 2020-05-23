@@ -32,10 +32,13 @@ the following is a breakdown of the minimum viable product (mvp) for this web ap
 * search by file type (stretch)
 * saving searches
 
-## Stretch Features
+## future/stretch features 
 ### sharing
 * allow users to share notes with each other
 * allow real-time collaboration between users on shared documents
+
+### chat functionality
+* allow users to be friends and chat with each other about notes
 
 ### other media types
 * allow users to upload photos, videos, audio, etc.
