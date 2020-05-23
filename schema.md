@@ -33,7 +33,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `userTags`
+### `users_tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -48,11 +48,11 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| name | string |  |
+| tag_name | string | not null, unique |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `taggedNotes`
+### `tagged_notes`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -62,7 +62,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `taggedNotebooks`
+### `tagged_notebooks`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
