@@ -1,6 +1,6 @@
 ### `users`
 ***
-| column | data type | restrictions |
+| `column` | `data type` | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | email | string | not null, unique |
