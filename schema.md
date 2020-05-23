@@ -17,6 +17,7 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | author_id | integer | not null, foreign key |
+| shortcut | boolean | not null, false default |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -28,6 +29,7 @@
 | title | string | not null, unique |
 | body | string |  |
 | notebook_id | integer | foreign key |
+| shortcut | boolean | not null, false default |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -36,17 +38,8 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
 | name | string |  |
-| notebook_id | integer | foreign_key |
-| note_id | integer | foreign key |
-| created_at | date | not null |
-| updated_at | date | not null |
-
-### `shortcuts`
-***
-| `column` | `data type` | `restrictions` |
-|--------|-----------|--------------|
-| id | integer | not null, primary key |
 | notebook_id | integer | foreign_key |
 | note_id | integer | foreign key |
 | created_at | date | not null |
