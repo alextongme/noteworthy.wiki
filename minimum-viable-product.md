@@ -4,36 +4,45 @@ the following is a breakdown of the minimum viable product (mvp) for this web ap
 * host up initial master branch on heroku
 
 ### user account setup
-* create, read, update, destroy user account
+* create, read
 * login/logout authorization
 
 ### notebooks
 * create, read, update & destroy notebooks
-* sorting functionality for views (date created, date modified, title)
 
 ### notes
 * create, read, update & destroy notes
-* trash bin for notes that purge in 30 days after removal
-* assign all notes to a notebook
-* sorting functionality for views (date created, date modified, title)
-* filter notes by tags
-* option to move notes between notebooks
-* modal popup when notes are updated
-* toggle width of text editor (full screen, fit to window, optimize readability)
-* allow tables, dividers, code block
 
 ### shortcuts
 * all notebooks & notes can be added to "shortcuts" navigation bar
 
 ### tagging
 * all notebooks & notes can be given multiple custom "tags"
+* tagged notebooks & notes can be accessed quickly in one folder
 
 ### search
 * search functionality to scan all notebooks & notes
+
+## future/stretch features 
+### user account setup
+* update, destroy user account
+
+### notebooks
+* sorting functionality for views (date created, date modified, title)
+
+### notes
+* sorting functionality for views (date created, date modified, title)
+* trash bin for notes that purge in 30 days after removal
+* filter notes by tags
+* option to move notes between notebooks
+* modal popup when notes are updated
+* toggle width of text editor (full screen, fit to window, optimize readability)
+* allow tables, dividers, code block
+
+### search
 * search by file type (stretch)
 * saving searches
 
-## future/stretch features 
 ### sharing
 * allow users to share notes with each other
 * allow real-time collaboration between users on shared documents
