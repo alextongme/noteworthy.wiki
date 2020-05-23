@@ -1,6 +1,3 @@
-Welcome to the noteworthy wiki!
+noteworthy, an evernote clone worthy of its predecessor
 
-noteworthy, an Evernote clone worthy of its predecessor
-
-| Evernote | MVC | How to Setup | Sources |
-|----------|-----|--------------|---------|
+please use the navigation on the right
