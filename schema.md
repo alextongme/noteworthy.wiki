@@ -10,7 +10,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### notebooks
+### `notebooks`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -20,7 +20,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### notes
+### `notes`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
@@ -31,7 +31,7 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### tags
+### `tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
