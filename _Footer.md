@@ -1,2 +1,1 @@
-## Questions?
-Shoot me an email: tongsalex@gmail.com
+`tongsalex.com` `github.com/tongsalex` `linkedin.com/in/tongsalex` tongsalex@gmail.com
