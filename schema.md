@@ -42,6 +42,7 @@
 | updated_at | date | not null |
 
 ### shortcuts
+***
 | column | data type | restrictions |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
