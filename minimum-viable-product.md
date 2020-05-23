@@ -1,29 +1,35 @@
-the following is a breakdown of the minimum viable product (mvp) for this web application:
+the following is a breakdown of the minimum viable product [mvp] for this web application:
 
-### heroku hosting
-* host up initial master branch on heroku
+### production readme
+* have detailed docs outlining the entire process of the project
 
 ### user account setup
-* create, read
+* new account, update account
 * login/logout authorization
+* guest/demo login
 
 ### notebooks
 * create, read, update & destroy notebooks
 
 ### notes
 * create, read, update & destroy notes
-
-### shortcuts
-* all notebooks & notes can be added to "shortcuts" navigation bar
+* make notes belong to notebooks
 
 ### tagging
 * all notebooks & notes can be given multiple custom "tags"
-* tagged notebooks & notes can be accessed quickly in one folder
+* tagged notebooks & notes can be accessed together in folders by their corresponding tag
+
+### heroku hosting
+* host up master branch on heroku
+## future/stretch features
+### shortcuts
+* all notebooks & notes can be added to "shortcuts" navigation bar
 
 ### search
 * search functionality to scan all notebooks & notes
+* search by file type (stretch)
+* saving searches
 
-## future/stretch features 
 ### user account setup
 * update, destroy user account
 
@@ -38,10 +44,6 @@ the following is a breakdown of the minimum viable product (mvp) for this web ap
 * modal popup when notes are updated
 * toggle width of text editor (full screen, fit to window, optimize readability)
 * allow tables, dividers, code block
-
-### search
-* search by file type (stretch)
-* saving searches
 
 ### sharing
 * allow users to share notes with each other
