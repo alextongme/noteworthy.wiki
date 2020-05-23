@@ -3,7 +3,6 @@ an Evernote clone worthy of its predecessor. Here is a breakdown of the minimum 
 
 ## 1. Heroku hosting: master branch
 ## 2. User account setup
-### Creation, reading, updating, destroying
 1. Creating a new account
 * Incorporating auth with new user
 2. Reading
