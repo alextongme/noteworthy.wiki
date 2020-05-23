@@ -8,8 +8,6 @@ an Evernote clone worthy of its predecessor. Here is a breakdown of the minimum 
 2. Reading
 3. Updating
 4. Destroying user account
-### Auth
-### Creation
 ## 3. Notes
 ## 4. 
 ## 5. 
