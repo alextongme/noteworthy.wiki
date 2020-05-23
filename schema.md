@@ -33,14 +33,39 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `tags`
+### `userTags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
+| tag_id | integer |  |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+### `tags`
+***
+| `column` | `data type` | `restrictions` |
+|--------|-----------|--------------|
+| id | integer | not null, primary key |
 | name | string |  |
-| notebook_id | integer | foreign_key |
-| note_id | integer | foreign key |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+### `taggedNotes`
+***
+| `column` | `data type` | `restrictions` |
+|--------|-----------|--------------|
+| id | integer | not null, primary key |
+| name | string |  |
+| created_at | date | not null |
+| updated_at | date | not null |
+
+### `taggedNotebooks`
+***
+| `column` | `data type` | `restrictions` |
+|--------|-----------|--------------|
+| id | integer | not null, primary key |
+| name | string |  |
 | created_at | date | not null |
 | updated_at | date | not null |
