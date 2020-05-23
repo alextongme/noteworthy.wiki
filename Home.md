@@ -1,3 +1,3 @@
 Welcome to the noteworthy wiki!
 
-## Please use navigation on the right.
+Please use the navigation bar on the right.
