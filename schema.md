@@ -57,7 +57,8 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| name | string |  |
+| tag_id | integer | not null, foreign key |
+| note_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -66,6 +67,7 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| name | string |  |
+| tag_id | integer | not null, foreign key |
+| notebook_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
