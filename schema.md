@@ -7,6 +7,8 @@
 | username | string | not null, unique |
 | password_digest | string | not null |
 | session_token | string | not null, unique |
+| first_name | string | not null |
+| last_name | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
