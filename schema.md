@@ -20,6 +20,7 @@
 | user_id | integer | not null, foreign key |
 | notebook_id | integer | not null, foreign key |
 | shortcut | boolean | not null, false default |
+* index on [user_id, notebook_id], unique
 
 ### `notebooks`
 ***
@@ -37,6 +38,7 @@
 | id | integer | not null, primary key |
 | notebook_id | integer | not null, foreign key |
 | note_id | integer | not null, foreign key |
+* index on [note_id, notebook_id], unique
 
 ### `user_notes`
 ***
@@ -46,6 +48,7 @@
 | user_id | integer | not null, foreign key |
 | note_id | integer | not null, foreign key |
 | shortcut | boolean | not null, false default |
+* index on [user_id, note_id], unique
 
 ### `notes`
 ***
@@ -67,6 +70,7 @@
 | tag_id | integer |  |
 | created_at | date | not null |
 | updated_at | date | not null |
+* index on [user_id, tag_id], unique
 
 ### `tags`
 ***
@@ -86,6 +90,7 @@
 | note_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
+* index on [note_id, tag_id], unique
 
 ### `notebook_tags`
 ***
@@ -96,3 +101,4 @@
 | notebook_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
+* index on [tag_id, notebook_id], unique
