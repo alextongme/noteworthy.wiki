@@ -61,7 +61,6 @@
 | id | integer | not null, primary key |
 | title | string | not null, unique |
 | body | string |  |
-| notebook_id | integer | foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
 
