@@ -61,13 +61,13 @@
             },
             2: {
                 id: 2,
-                name: "app academy"
+                name: "app academy",
                 notebook_ids: [1],
                 note_ids: [1],
             },
             3: {
                 id: 1,
-                name: "home"
+                name: "home",
                 notebook_ids: [2],
                 note_ids: [3],
             }
