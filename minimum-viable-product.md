@@ -11,10 +11,13 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 
 ### notebooks
 * create, read, update & destroy notebooks
-* notebooks will have an index, show
+* notebooks will have an index page 
+* notebooks will have a show page with all accompanying notes
+
 ### notes
 * create, read, update & destroy notes
 * make notes belong to notebooks
+* notes will have an index page tied into the notebooks show page, and a show page editor
 
 ### tagging
 * all notebooks & notes can be given multiple custom "tags"
