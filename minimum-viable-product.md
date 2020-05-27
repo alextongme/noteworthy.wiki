@@ -15,14 +15,15 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 ### notes
 * create, read, update & destroy notes
 * make notes belong to notebooks
-* implement react quill component for rich text editing 
-
 ### tagging
 * all notebooks & notes can be given multiple custom "tags"
 * tagged notebooks & notes can be accessed together in folders by their corresponding tag
 
 ### production readme
 * have detailed docs outlining the entire process of the project
+
+### rich text editor
+* implement react quill component for rich text editing 
 
 ## future/stretch features
 ### shortcuts
