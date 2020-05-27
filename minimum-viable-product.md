@@ -1,7 +1,7 @@
 the following is a breakdown of the minimum viable product [mvp] for this web application:
 
-### production readme
-* have detailed docs outlining the entire process of the project
+### heroku hosting
+* host up master branch on heroku
 
 ### user account setup
 * new account, update account
@@ -19,8 +19,9 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 * all notebooks & notes can be given multiple custom "tags"
 * tagged notebooks & notes can be accessed together in folders by their corresponding tag
 
-### heroku hosting
-* host up master branch on heroku
+### production readme
+* have detailed docs outlining the entire process of the project
+
 ## future/stretch features
 ### shortcuts
 * all notebooks & notes can be added to "shortcuts" navigation bar
