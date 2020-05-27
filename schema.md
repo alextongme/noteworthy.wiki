@@ -67,26 +67,16 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-### `user_tags`
-***
-| `column` | `data type` | `restrictions` |
-|--------|-----------|--------------|
-| id | integer | not null, primary key |
-| user_id | integer | not null, foreign key |
-| tag_id | integer |  |
-| created_at | date | not null |
-| updated_at | date | not null |
-* index on [user_id, tag_id], unique
-
 ### `tags`
 ***
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
+| author_id | integer | not null, foreign key |
 | name | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
-* index on name
+* index on [name, author_id], unique
 
 ### `note_tags`
 ***
