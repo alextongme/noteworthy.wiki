@@ -11,6 +11,9 @@
 | last_name | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
+* index on username, unique
+* index on email, unique
+* index on session_token, unique
 
 ### `user_notebooks`
 ***
@@ -59,7 +62,7 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| title | string | not null, unique |
+| title | string | |
 | body | string |  |
 | created_at | date | not null |
 | updated_at | date | not null |
@@ -80,9 +83,10 @@
 | `column` | `data type` | `restrictions` |
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
-| tag_name | string | not null, unique |
+| name | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
+* index on name
 
 ### `note_tags`
 ***
