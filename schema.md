@@ -63,7 +63,7 @@
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | title | string | |
-| body | string |  |
+| body | text |  |
 | created_at | date | not null |
 | updated_at | date | not null |
 
