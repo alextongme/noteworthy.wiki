@@ -6,6 +6,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 ### user account setup
 * new account, update account
 * login/logout authorization
+    -logged out users will only have access to title & signup page
 * guest/demo login
 
 ### notebooks
@@ -14,6 +15,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 ### notes
 * create, read, update & destroy notes
 * make notes belong to notebooks
+* implement react quill component for rich text editing 
 
 ### tagging
 * all notebooks & notes can be given multiple custom "tags"
