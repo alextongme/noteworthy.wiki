@@ -1,7 +1,7 @@
 before login: components
 * root
- - app
-  - navBar
+  - app
+    - navBar
 >>* main
 >>* footer
 
