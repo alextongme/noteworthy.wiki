@@ -34,21 +34,21 @@
                 id: 1,
                 title: "first note",
                 body: "this is my first note in my first notebook",
-                notebookIds: [1],
+                notebookId: 1,
                 tagIds: [1, 2]
             },
             2: {
                 id: 2,
                 title: "first note",
                 body: "this is my first note in my second notebook",
-                notebookIds: [2],
+                notebookId: 2,
                 tagIds: []
             },
             3: {
                 id: 1,
                 title: "second note",
                 body: "this is my second note in my second notebook",
-                notebookIds: [2],
+                notebookId: 2,
                 tagIds: [3]
             }
         },
