@@ -1,18 +1,10 @@
-before login: components
 * root
   - app
     - navBar
     - main
     - footer
 
-after login:
-* root
-  - app
-    - sideNavBar
-    - directory container
-    - notebooks
-    - react-quill component
-
+### main component
 * /
   - splash
 * /login
@@ -21,9 +13,25 @@ after login:
   - sessionForm
 * /notebooks
   - notebookForm
+  - notebookIndex
+    - notebookIndexItem
 * /notebooks/:notebookId
   - notebookShow
+* /notebooks/:notebookId/edit
+  - notebookEdit
 * /notes
   - noteForm
+  - noteIndex
+    - noteIndexItem
 * /notes/:noteId
   - noteShow
+* /notes/:noteId/edit
+  - noteEdit
+* /tags
+  - tagForm
+  - tagIndex
+    - tagIndexItem
+* /tags/:tagId
+  - tagShow
+* /tags/:tagId/edit
+  - tagEdit
