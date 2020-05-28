@@ -2,28 +2,28 @@ before login: components
 * root
   - app
     - navBar
->>* main
->>* footer
+    - main
+    - footer
 
 after login:
 * root
->* app
->>* sideNavBar
->>* directory container
->>>* notebooks
->>* react-quill component
+  - app
+    - sideNavBar
+    - directory container
+    - notebooks
+    - react-quill component
 
 * /
->* splash
+  - splash
 * /login
->* sessionForm
+  - sessionForm
 * /signup
->* sessionForm
+  - sessionForm
 * /notebooks
->* notebookForm
+  - notebookForm
 * /notebooks/:notebookId
->* notebookShow
+  - notebookShow
 * /notes
->* noteForm
+  - noteForm
 * /notes/:noteId
->* noteShow
+  - noteShow
