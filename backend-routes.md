@@ -29,6 +29,12 @@
 * `PATCH api/notebooks/:id` - updates existing notebook for logged in user
 * `DELETE api/notebooks/:id` - deletes existing notebook for logged in user
 
+### `notebook_notes`
+* `GET api/notebookNotes` - returns all notebook-note foreign keys info
+* `POST api/notebookNotes` - creates new notebook-note foreign key relationship
+* `PATCH api/notebookNotes/:id` - updates notebook-note foreign key relationship
+* `DELETE api/notebookNotes/:id` - deletes notebook-note relationship
+
 ### `user_notes`
 * `GET api/userNotes` - returns all note foreign keys info for logged in user
 * `POST api/userNotes` - creates new user-note foreign key relationship
