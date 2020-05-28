@@ -13,7 +13,7 @@
 ### `tags`
 * `GET api/tags` - returns tags for logged in user
 * `POST api/tags` - creates new tag for logged in user
-* `PATCH api/tags` - updates existing tag for logged in user
+* `PATCH api/tags/:id` - updates existing tag for logged in user
 * `DELETE api/tags/:id` - deletes existing tag for logged in user
 
 ### `notebooks`
