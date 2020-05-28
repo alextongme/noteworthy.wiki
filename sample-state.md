@@ -6,27 +6,27 @@
                 id: 1,
                 email: "demo@demo.com",
                 username: "demoUser",
-                first_name: "demo",
-                last_name: "user",
-                user_notebook_ids: [1, 2],
-                user_note_ids: [1, 2, 3],
-                user_tag_ids: [1, 2, 3],
+                firstName: "demo",
+                lastName: "user",
+                userNotebookIds: [1, 2],
+                userNoteIds: [1, 2, 3],
+                userTagIds: [1, 2, 3],
             }
         },
         notebooks: {
             1: {
                 id: 1,
                 name: "my first notebook",
-                author_ids: [1],
-                note_ids: [1],
-                tag_ids: [2]
+                authorIds: [1],
+                noteIds: [1],
+                tagIds: [2]
             },
             2: {
                 id: 2,
                 name: "my first noteworthy book",
-                author_ids: [1],
-                note_ids: [2,3],
-                tag_ids: [3]
+                authorIds: [1],
+                noteIds: [2,3],
+                tagIds: [3]
             }
         },
         notes: {
@@ -34,42 +34,42 @@
                 id: 1,
                 title: "first note",
                 body: "this is my first note in my first notebook",
-                notebook_ids: [1],
-                tag_ids: [1, 2]
+                notebookIds: [1],
+                tagIds: [1, 2]
             },
             2: {
                 id: 2,
                 title: "first note",
                 body: "this is my first note in my second notebook",
-                notebook_ids: [2],
-                tag_ids: []
+                notebookIds: [2],
+                tagIds: []
             },
             3: {
                 id: 1,
                 title: "second note",
                 body: "this is my second note in my second notebook",
-                notebook_ids: [2],
-                tag_ids: [3]
+                notebookIds: [2],
+                tagIds: [3]
             }
         },
         tags: {
             1: {
                 id: 1,
                 name: "school",
-                notebook_ids: [],
-                note_ids: [1],
+                notebookIds: [],
+                noteIds: [1],
             },
             2: {
                 id: 2,
                 name: "app academy",
-                notebook_ids: [1],
-                note_ids: [1],
+                notebookIds: [1],
+                noteIds: [1],
             },
             3: {
                 id: 1,
                 name: "home",
-                notebook_ids: [2],
-                note_ids: [3],
+                notebookIds: [2],
+                noteIds: [3],
             }
         }
     },
