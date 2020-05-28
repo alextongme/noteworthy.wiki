@@ -1,8 +1,8 @@
-* root
-  - app
-    - navBar
-    - main
-    - footer
+* `root`
+  - `app`
+    - `navBar`
+    - `main`
+    - `footer`
 
 ### main component
 * /
