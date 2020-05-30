@@ -1,20 +1,20 @@
-* `root`
-  - `app`
-    - `navBar`
-    - `main`
-    - `footer`
+* `Root`
+  - `App`
+    - `NavBar`
+    - `Main`
+    - `Footer`
 
 ### main component
 * /
-  - splash
-* /login
-  - sessionForm
-* /signup
-  - sessionForm
-* /notebooks
-  - notebookForm
-  - notebookIndex
-    - notebookIndexItem
+  - Splash
+* /Login
+  - SessionForm
+* /Signup
+  - SessionForm
+* /Notebooks
+  - NotebookForm
+  - NotebookIndex
+    - NotebookIndexItem
 * /notebooks/:notebookId
   - notebookShow
 * /notebooks/:notebookId/edit
@@ -28,7 +28,6 @@
 * /notes/:noteId/edit
   - noteEdit
 * /tags
-  - tagForm
   - tagIndex
     - tagIndexItem
 * /tags/:tagId
