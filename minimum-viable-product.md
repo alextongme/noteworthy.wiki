@@ -4,24 +4,27 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 * host up master branch on heroku
 
 ### user account setup
-* new account, update account
-* login/logout authorization
+* signup `component` for new user
+* login `component` for existing user
+* demo login button
+* login/logout authorization components
     -logged out users will only have access to the title & signup pages
-* guest/demo login
 
 ### notebooks
 * create, read, update & destroy notebooks
-* notebooks will have an index page 
-* notebooks will have a show page with all accompanying notes
+* notebooks will have an index `component` for all notebooks tied to user
+* notebooks will have a show `component` with all accompanying notes
+* notebooks will have a create, update (name), and delete `modal`
 
 ### notes
 * create, read, update & destroy notes
-* make notes belong to notebooks
-* notes will have an index page tied into the notebooks show page, and a show page editor
+* notes will have an index `component` for all notes tied to user
+* notes index component will have a filter function to show notes by chosen tags
 
 ### tagging
-* all notebooks & notes can be given multiple custom "tags"
-* tagged notebooks & notes can be accessed together in folders by their corresponding tag
+* all notes can be given multiple custom "tags"
+* tags will have an index `component` for all tags tied to user
+* tagged notes will be rendered in the notes index `component`
 
 ### rich text editor
 * implement react quill component for rich text editing
