@@ -27,7 +27,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 * tagged notes will be rendered in the notes index `component`
 
 ### rich text editor
-* implement react quill component for rich text editing
+* implement react quill `component` for rich text editing
 
 ### production readme
 * have detailed docs outlining the entire process of the project
