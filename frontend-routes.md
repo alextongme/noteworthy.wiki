@@ -1,10 +1,13 @@
 * `Root`
-  - `App`
-    - `NavBar`
-    - `Main`
-    - `Footer`
+  - `Index`
+    - `App`
+      - routes
+        - `Home`
+        - `LoginContainer`
+        - `SignupContainer`
+        - `MainContainer`
 
-### main component
+### MainContainer
 * /
   - Splash
 * /Login
