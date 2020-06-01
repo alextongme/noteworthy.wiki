@@ -88,14 +88,3 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 * index on [note_id, tag_id], unique
-
-### `notebook_tags`
-***
-| `column` | `data type` | `restrictions` |
-|--------|-----------|--------------|
-| id | integer | not null, primary key |
-| tag_id | integer | not null, foreign key |
-| notebook_id | integer | not null, foreign key |
-| created_at | date | not null |
-| updated_at | date | not null |
-* index on [tag_id, notebook_id], unique
