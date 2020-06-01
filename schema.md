@@ -44,7 +44,7 @@
 | note_id | integer | not null, foreign key |
 | created_at | date | not null |
 | updated_at | date | not null |
-* index on [note_id, notebook_id], unique
+* index on [notebook_id, note_id], unique
 
 ### `user_notes`
 ***
@@ -76,7 +76,7 @@
 | name | string | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
-* index on [name, author_id], unique
+* index on [author_id, name], unique
 
 ### `note_tags`
 ***
