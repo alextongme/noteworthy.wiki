@@ -30,7 +30,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 - [x] implement react quill `component` for rich text editing
 
 ### production readme
-- [] have detailed docs outlining the entire process of the project
+- [ ] have detailed docs outlining the entire process of the project
 
 ## future/stretch features
 ### shortcuts
