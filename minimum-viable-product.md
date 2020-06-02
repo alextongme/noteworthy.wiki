@@ -1,34 +1,41 @@
 the following is a breakdown of the minimum viable product [mvp] for this web application:
 
-### heroku hosting - [x]
+- [x]
+### heroku hosting
 * host up master branch on heroku
 
-### user account setup - [x]
+- [x]
+### user account setup
 * signup `component` for new user
 * login `component` for existing user
 * demo login button
 * login/logout authorization components
     -logged out users will only have access to the title & signup pages
 
+- []
 ### notebooks
 * create, read, update & destroy notebooks
 * notebooks will have an index `component` for all notebooks tied to user
 * notebooks will have a show `component` with all accompanying notes
 * notebooks will have a create, update (name), and delete `modal`
 
+- []
 ### notes
 * create, read, update & destroy notes
 * notes will have an index `component` for all notes tied to user
 * notes index component will have a filter function to show notes by chosen tags
 
+- []
 ### tagging
 * all notes can be given multiple custom "tags"
 * tags will have an index `component` for all tags tied to user
 * tagged notes will be rendered in the notes index `component`
 
+- []
 ### rich text editor
 * implement react quill `component` for rich text editing
 
+- []
 ### production readme
 * have detailed docs outlining the entire process of the project
 
