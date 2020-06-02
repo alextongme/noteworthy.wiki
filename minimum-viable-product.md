@@ -6,7 +6,6 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 ### user account setup
 - [x] signup `component` for new user
 - [x] login `component` for existing user
-    - [ ] login checks if email exists in database
 - [x] demo login button
 - [x] login/logout authorization components
     - [x] logged out users will only have access to the title & signup pages
