@@ -1,9 +1,9 @@
 the following is a breakdown of the minimum viable product [mvp] for this web application:
 
-- [x] ### heroku hosting
+### heroku hosting - [x]
 * host up master branch on heroku
 
-- [x] ### user account setup
+### user account setup - [x]
 * signup `component` for new user
 * login `component` for existing user
 * demo login button
