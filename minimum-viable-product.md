@@ -14,7 +14,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 
 ### notebooks
 - [x] create notebooks
-    - [ ] create will be a modal
+    - [X] create will be a modal
 - [x] show all notebooks
     - [ ] notebooks will have an index `component` for all notebooks tied to user
     - [ ] notebooks will have a show `component` with all accompanying notes
