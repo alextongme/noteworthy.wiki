@@ -4,11 +4,11 @@
 |--------|-----------|--------------|
 | id | integer | not null, primary key |
 | email | string | not null, unique |
-| username | string | not null, unique |
+| username | string | unique |
 | password_digest | string | not null |
 | session_token | string | not null, unique |
-| first_name | string | not null |
-| last_name | string | not null |
+| first_name | string | |
+| last_name | string | |
 | created_at | date | not null |
 | updated_at | date | not null |
 * index on username, unique
