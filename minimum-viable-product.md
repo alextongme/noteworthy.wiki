@@ -14,25 +14,24 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 
 ### notebooks
 - [x] create notebooks
-    - [X] create will be a modal
+    - [x] create will be a modal
 - [x] show all notebooks
-    - [ ] notebooks will have an index `component` for all notebooks tied to user
-    - [ ] notebooks will have a show `component` with all accompanying notes
+    - [x] notebooks will have an index `component` for all notebooks tied to user
+    - [ ] notebooks will route to a show `component` showing all notebook's accompanying notes
 - [x] update notebook name
-    - [ ] create will be a modal
+    - [x] create will be a modal
 - [x] delete notebook
-    - [ ] create will be a modal
+    - [x] create will be a modal
 
 ### notes
 - [ ] create notes
-    - [ ] create will be a modal
+    - [ ] create will automatically add a new note and open the editor
 - [x] show all notes
     - [ ] notes will have an index `component` for all notebooks tied to user
     - [ ] notes' show component for a single note will be tied into React Quill editor under update
 - [ ] update note title & body
     - [ ] update will be React Quill editor
 - [ ] delete note
-    - [ ] create will be a modal
 
 ### tagging
 - [ ] all notes can be given multiple custom "tags"
