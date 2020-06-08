@@ -24,13 +24,16 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
     - [x] create will be a modal
 
 ### notes
-- [ ] create notes
-    - [ ] create will automatically add a new note and open the editor
+- [x] create notes
+    - [x] create will automatically add a new note
+    - [x] create will open a React Quill editor
 - [x] show all notes
-    - [ ] notes will have an index `component` for all notebooks tied to user
-    - [ ] notes' show component for a single note will be tied into React Quill editor under update
-- [ ] update note title & body
-    - [ ] update will be React Quill editor
+    - [x] notes will have a nav `component` to show all of users notes
+    - [ ] notes will have a nav `component` for each notebook's notes
+    - [ ] notes' show `component` for a single note will be tied into React Quill editor under update
+- [x] update note title & body
+    - [x] update will be in a React Quill editor
+    - [x] updating notes autosaves
 - [ ] delete note
 
 ### tagging
@@ -46,42 +49,42 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 
 ## future/stretch features
 ### shortcuts
-* all notebooks & notes can be added to "shortcuts" navigation bar
+- [ ] all notebooks & notes can be added to "shortcuts" navigation bar
 
 ### search
-* search functionality to scan all notebooks & notes
-* search by file type (stretch)
-* saving searches
+- [ ] search functionality to scan all notebooks & notes
+- [ ] search by file type (stretch)
+- [ ] saving searches
 
 ### user account setup
-* update, destroy user account
+- [ ] update, destroy user account
 
 ### notebooks
-* sorting functionality for views (date created, date modified, title)
+- [ ] sorting functionality for views (date created, date modified, title)
 
 ### notes
-* sorting functionality for views (date created, date modified, title)
-* trash bin for notes that purge in 30 days after removal
-* filter notes by tags
-* option to move notes between notebooks
-* modal popup when notes are updated
-* toggle width of text editor (full screen, fit to window, optimize readability)
-* allow tables, dividers, code block
+- [ ] sorting functionality for views (date created, date modified, title)
+- [ ] trash bin for notes that purge in 30 days after removal
+- [ ] filter notes by tags
+- [ ] option to move notes between notebooks
+- [ ] modal popup when notes are updated
+- [ ] toggle width of text editor (full screen, fit to window, optimize readability)
+- [ ] allow tables, dividers, code block
 
 ### sharing
-* allow users to share notes with each other
-* allow real-time collaboration between users on shared documents
+- [ ] allow users to share notes with each other
+- [ ] allow real-time collaboration between users on shared documents
 
 ### templates
-* users can save templates/forms to recreate documents with different information
+- [ ] users can save templates/forms to recreate documents with different information
 
 ### spaces for businesses/teams
-* teams can share notebooks, notes, files in a dedicated "space"
-* news area for team articles and updates
-* notes can be pinned for entire teams
+- [ ] teams can share notebooks, notes, files in a dedicated "space"
+- [ ] news area for team articles and updates
+- [ ] notes can be pinned for entire teams
 
 ### chat functionality
-* allow users to be friends and chat with each other about notes
+- [ ] allow users to be friends and chat with each other about notes
 
 ### other media types
-* allow users to upload photos, videos, audio, etc.
+- [ ] allow users to upload photos, videos, audio, etc.
