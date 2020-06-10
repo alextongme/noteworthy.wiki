@@ -29,12 +29,12 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
     - [x] create will open a React Quill editor
 - [x] show all notes
     - [x] notes will have a nav `component` to show all of users notes
-    - [ ] notes will have a nav `component` for each notebook's notes
-    - [ ] notes' show `component` for a single note will be tied into React Quill editor under update
+    - [x] notes will have a nav `component` for each notebook's notes
+    - [x] notes' show `component` for a single note will be tied into React Quill editor under update
 - [x] update note title & body
     - [x] update will be in a React Quill editor
     - [x] updating notes autosaves
-- [ ] delete note
+- [x] delete note
 
 ### tagging
 - [ ] all notes can be given multiple custom "tags"
