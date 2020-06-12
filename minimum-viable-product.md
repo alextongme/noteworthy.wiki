@@ -39,7 +39,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 ### tagging
 - [ ] all notes can be given multiple custom "tags"
 - [x] tags will have an index `component` for all tags tied to user
-- [ ] tagged notes will be rendered in the notes index `component`
+- [x] tagged notes will be rendered in the notes index `component`
 
 ### rich text editor
 - [x] implement react quill `component` for rich text editing
