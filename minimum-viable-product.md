@@ -17,7 +17,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
     - [x] create will be a modal
 - [x] show all notebooks
     - [x] notebooks will have an index `component` for all notebooks tied to user
-    - [ ] notebooks will route to a show `component` showing all notebook's accompanying notes
+    - [x] notebooks will route to a show `component` showing all notebook's accompanying notes
 - [x] update notebook name
     - [x] create will be a modal
 - [x] delete notebook
@@ -38,7 +38,7 @@ the following is a breakdown of the minimum viable product [mvp] for this web ap
 
 ### tagging
 - [ ] all notes can be given multiple custom "tags"
-- [ ] tags will have an index `component` for all tags tied to user
+- [x] tags will have an index `component` for all tags tied to user
 - [ ] tagged notes will be rendered in the notes index `component`
 
 ### rich text editor
